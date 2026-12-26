@@ -1,0 +1,7 @@
+# Used instead of .gitignore for cloud builds, so .env and google-services.json are included.
+node_modules/
+.expo/
+dist/
+/ios
+/android
+/supabase

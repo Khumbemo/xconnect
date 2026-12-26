@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "XConnect",
+    "slug": "xconnect",
+    "scheme": "xconnect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.xconnect.friends",
+      "infoPlist": { "ITSAppUsesNonExemptEncryption": false }
+    },
+    "android": {
+      "package": "com.xconnect.friends",
+      "adaptiveIcon": {
+        "backgroundColor": "#00684A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": { "favicon": "./assets/favicon.png", "output": "single" },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      ["expo-splash-screen", { "backgroundColor": "#A2D6F8", "image": "./assets/splash-icon.png", "imageWidth": 180 }],
+      ["expo-location", {
+        "locationWhenInUsePermission": "XConnect shows your location only to friends you share it with or ask for a pickup.",
+        "locationAlwaysAndWhenInUsePermission": "XConnect keeps your location up to date for the friends you are sharing with, even when your screen is off.",
+        "locationAlwaysPermission": false,
+        "motionUsagePermission": false,
+        "isIosBackgroundLocationEnabled": true,
+        "isAndroidForegroundServiceEnabled": true
+      }],
+      ["expo-image-picker", {
+        "photosPermission": "Choose photos to share with your friends.",
+        "cameraPermission": "Take photos to share with your friends.",
+        "microphonePermission": false
+      }],
+      ["expo-notifications", { "color": "#1B6FD0" }]
+    ]
+  }
+}
