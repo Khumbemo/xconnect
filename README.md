@@ -127,3 +127,8 @@ npm run typecheck
 npx supabase start    # needs Docker
 psql postgresql://postgres:postgres@127.0.0.1:54322/postgres -v ON_ERROR_STOP=1 -f supabase/tests/privacy.sql
 ```
+
+## License
+
+All rights reserved. You may not copy, use, change or share this app or its code without written permission. See
+[LICENSE](LICENSE).

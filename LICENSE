@@ -1,0 +1,61 @@
+XCONNECT PROPRIETARY LICENSE
+
+Copyright (c) 2026 Khumbemo (https://github.com/Khumbemo). All rights reserved.
+
+1. Ownership
+   XConnect, meaning its source code, design, logo, icons, text and
+   documentation (the "Software"), belongs to the copyright holder. It is not
+   open source. Being able to see the Software gives you no right to use it.
+
+2. What you may not do
+   Without written permission from the copyright holder given in advance, you
+   may not, in whole or in part:
+   a. copy, download, install, run or use the Software;
+   b. change, translate or adapt it, or make anything based on it;
+   c. publish, share, sell, rent, lend, sublicense or host it;
+   d. use it in another product or service, commercial or not;
+   e. reverse engineer, decompile or disassemble it, except where the law
+      allows this regardless of this license;
+   f. use it to train, test or improve a machine learning model;
+   g. use the XConnect name, logo or design, or anything easily confused with
+      them;
+   h. remove or change this license or any copyright notice.
+
+3. People who are given the app
+   If the copyright holder, or someone they have authorised, gives you a built
+   copy of the app, you may install it and use it for yourself, as it is
+   intended. This permission is personal, cannot be passed on, and can be
+   withdrawn at any time. Everything in section 2 still applies otherwise.
+
+4. GitHub
+   While the Software is in a public GitHub repository, GitHub's Terms of
+   Service let other GitHub users view it and fork it on GitHub. Nothing beyond
+   what those terms require is granted here.
+
+5. Contributions
+   Sending a change or suggestion gives you no rights in the Software. By
+   sending one, you confirm that it is yours to give, and you allow the
+   copyright holder to use, change and license it without limit or payment.
+
+6. Work by others
+   Libraries, fonts, icons, map data and other third-party material used by the
+   Software, including code from the Expo project template (MIT License,
+   Copyright (c) 2015-present 650 Industries, Inc.), stay under their owners'
+   own licenses. This license does not limit rights those licenses give you.
+   The Lotha words come from G. E. Marrison (1967), The Classification of the
+   Naga Languages of North-East India, digitised at
+   https://github.com/lexibank/marrisonnaga (CC BY 4.0).
+
+7. Ending
+   Any permission ends at once if you break this license. You must then stop
+   using the Software and delete every copy you have.
+
+8. No warranty
+   The Software is provided "as is", without warranty of any kind. It is not an
+   emergency service: locations, pickups and SOS alerts may be late, wrong or
+   not arrive at all. As far as the law allows, the copyright holder is not
+   liable for any loss or harm that comes from the Software or its use.
+
+9. Permission
+   To ask for permission, contact the copyright holder through
+   https://github.com/Khumbemo.
